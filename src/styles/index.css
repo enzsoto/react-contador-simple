@@ -9,3 +9,30 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+
+.counter-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background: black;
+  padding: 20px;
+  margin: 40px auto;
+  width: fit-content;
+}
+
+.counter-box {
+  width: 90px;
+  height: 130px;
+  background: #111;
+  color: white;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 70px;
+}
+
+.icon-box {
+  font-size: 50px;
+}
